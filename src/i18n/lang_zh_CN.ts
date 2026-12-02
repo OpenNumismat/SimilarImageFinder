@@ -356,7 +356,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Edit...</source>
-        <translation type="unfinished"/>
+        <translation>编辑...</translation>
     </message>
     <message>
         <source>Copy</source>
