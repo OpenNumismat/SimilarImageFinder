@@ -333,7 +333,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Background color</source>
-        <translation type="unfinished"/>
+        <translation>背景颜色</translation>
     </message>
     <message>
         <source>Open File</source>
