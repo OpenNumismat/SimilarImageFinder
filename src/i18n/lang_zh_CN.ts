@@ -318,7 +318,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Save changes to current image?</source>
-        <translation type="unfinished"/>
+        <translation>是否保存对当前图片的修改？</translation>
     </message>
     <message>
         <source>Don&apos;t show this again</source>
