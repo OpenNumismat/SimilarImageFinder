@@ -394,7 +394,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Auto crop</source>
-        <translation type="unfinished"/>
+        <translation>自动裁切</translation>
     </message>
     <message>
         <source>Show grid</source>
