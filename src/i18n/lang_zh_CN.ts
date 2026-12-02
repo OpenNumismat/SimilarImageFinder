@@ -329,7 +329,7 @@ drag-n-drop to add an image)</source>
     <name>ImageEditorWindow</name>
     <message>
         <source>&amp;Open...</source>
-        <translation type="unfinished"/>
+        <translation>&amp;打开...</translation>
     </message>
     <message>
         <source>Background color</source>
