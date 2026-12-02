@@ -390,7 +390,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Angle</source>
-        <translation type="unfinished"/>
+        <translation>角度</translation>
     </message>
     <message>
         <source>Auto crop</source>
