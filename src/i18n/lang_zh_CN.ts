@@ -322,7 +322,7 @@ drag-n-drop to add an image)</source>
     </message>
     <message>
         <source>Don&apos;t show this again</source>
-        <translation type="unfinished"/>
+        <translation>不再提示此项</translation>
     </message>
 </context>
 <context>
@@ -379,7 +379,7 @@ drag-n-drop to add an image)</source>
     <name>InfoMessageBox</name>
     <message>
         <source>Don&apos;t show this again</source>
-        <translation type="unfinished"/>
+        <translation>不再提示此项</translation>
     </message>
 </context>
 <context>
