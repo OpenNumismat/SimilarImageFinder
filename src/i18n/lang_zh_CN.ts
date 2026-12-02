@@ -386,7 +386,7 @@ drag-n-drop to add an image)</source>
     <name>RotateDialog</name>
     <message>
         <source>Rotate</source>
-        <translation type="unfinished"/>
+        <translation>旋转</translation>
     </message>
     <message>
         <source>Angle</source>
